@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ChaiSePremTak.love — Radha Bhakt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Audio (music.mp3 included) -->
+<audio id="bgMusic" src="music.mp3" preload="auto"></audio>
+
+<div class="page">
+  <div class="card">
+    <!-- Center photo -->
+    <div class="photo-frame">
+      <img id="centerPhoto" src="image.jpg" alt="Radha & Krishna">
+      <div class="photo-glow"></div>
+    </div>
+
+    <h1 class="greeting">Hey Radha… <span class="sub">Suno na ☕💞</span></h1>
+
+    <p class="line">"Tum Chai khatm hone tk sath dene ka wada karo,<br>mai akhari ghunt bhi akhari sans tk piyunga."</p>
+
+    <div class="btn-row">
+      <button class="btn btn-yes" id="yesBtn">Haa</button>
+      <button class="btn btn-no" id="noBtn">Naa</button>
+    </div>
+
+    <p id="hint" class="hint">Bhaag mat, pyar se soch le 😏</p>
+
+    <p class="signature">— Radha Bhakt ❤️</p>
+  </div>
+</div>
+
+<!-- Modal -->
+<div id="modal" class="modal" role="dialog" aria-hidden="true">
+  <div class="modal-box">
+    <h2>💘 Accepted 💘</h2>
+    <p class="popup-line">Tumhare bina adhura hoon…</p>
+    <button id="closeModal" class="modal-close">Ok</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
